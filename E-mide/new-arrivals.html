@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Arrivals - Everything Mide</title>
+  <link rel="stylesheet" href="./styles/new-arrival.css" />
+  <script src="https://kit.fontawesome.com/YOUR_KIT_ID.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div class="marquee-container">
+    <div class="marquee">
+        <span>LAGOS DELIVERY 1 - 3 WORKING DAYS . OUTSIDE LAGOS 3 - 5 WORKING DAYS .</span>
+        <span>LAGOS DELIVERY 1 - 3 WORKING DAYS . OUTSIDE LAGOS 3 - 5 WORKING DAYS .</span>
+        <span>LAGOS DELIVERY 1 - 3 WORKING DAYS . OUTSIDE LAGOS 3 - 5 WORKING DAYS .</span>
+
+    </div>
+  </div>
+
+    <!-- nav bar -->
+    <header>
+      <div>
+          <nav>
+              <ul class="navbar">
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="./about.html">About</a></li>
+                  <li class="dropdown">
+                    <a href="#">Collection</a>
+                      <ul class="dropdown-menu">
+                        <li><a href="women.html">Women's Wear</a></li>
+                        <li><a href="men.html">Men's Wear</a></li>
+                        <li><a href="new-arrivals.html">New Arrivals</a></li>
+                      </ul>
+                    </li>
+              </ul>
+          </nav>
+      </div>
+      <div class="logo">
+         EVERYTHING MIDE
+      </div>
+      <div>
+          <nav>
+              <ul class="navbar">
+                <li><a href="shop.html">Shop</a></li>
+                  <li><a href="chatWithStylist.html">Chat with stylist</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+              </ul>
+          </nav>
+      </div>
+    </header>
+  
+    <h1>New Arrivals</h1>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn active" data-filter="men">Men</button>
+      <button class="filter-btn active" data-filter="women">Women</button>
+    </div>
+
+    <section class="product-grid">
+
+      <div class="product-card men">
+        <img src="./images/img 2.jpg" alt="">
+        <h3>Men's Baggy Jeans</h3>
+        <p>#15,000</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+
+      <div class="product-card women">
+        <img src="./images/img 2.jpg" alt="">
+        <h3>Women's Baggy Jeans</h3>
+        <p>#15,000</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+
+      <div class="product-card women">
+        <img src="./images/img 2.jpg" alt="">
+        <h3>Trendy Women's Top</h3>
+        <p>#10,000</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+
+      <div class="product-card women">
+        <img src="./images/img 2.jpg" alt="">
+        <h3>Bag</h3>
+        <p>#25,000</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+
+      <div class="product-card men">
+        <img src="./images/img 2.jpg" alt="">
+        <h3>Men's Baggy Jeans</h3>
+        <p>#15,000</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+
+      <div class="product-card men">
+        <img src="./images/img 2.jpg" alt="">
+        <h3>Men's Baggy Jeans</h3>
+        <p>#15,000</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+    </section>
+
+
+  <!-- footer -->
+       <footer>
+        <div class="footer-container">
+
+          <div class="footer-about">
+            <h4>Everything Mide</h4>
+            <p>Your one-stop fashion shop for stylish men & women.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Quick links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">Shop</a></li>
+              <li><a href="chatWithStylist.html">Chat with Stylist</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4>Contact</h4>
+            <p><span>Email:</span> everythingmide@example.com</p>
+            <p><span>Phone:</span> +234 802 2100 162</p>
+            <p><span>Location:</span>Lagos, Nigeria</p>
+          </div>
+          <div class="footer-newsletter">
+            <h4>Newsletter</h4>
+            <p>Be the first to know when new products and bonus packages published</p>
+
+            <form action="">
+              <input type="email" placeholder="Enter your email" name="email">
+              <button>Subscribe</button>
+            </form>
+          </div>
+
+        </div>
+
+        <div class="footer-bottom">
+          <div class="footer-socials">
+            <a href="#"><i class="fab fa-instagram" style="color: #e91e63;"></i></a>
+            <a href="#"><i class="fab fa-tiktok" style="color: #e91e63;"></i></a>
+            <a href="#"><i class="fab fa-facebook-f" style="color: #e91e63;"></i></a>
+            <a href="#"><i class="fab fa-snapchat-ghost" style="color: #e91e63;"></i></a>
+          </div>
+          <p>&copy; 2025 Everything Mide. All rights reserved.</p>
+      </div>
+       </footer>
+    
+  <script>
+    document.querySelectorAll('.add-to-cart').forEach(button => {
+      button.addEventListener('click', () => alert('Item added to cart!'));
+    });
+  </script>
+</body>
+</html>

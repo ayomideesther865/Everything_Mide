@@ -1,0 +1,332 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: antiquewhite;
+    font-family: 'Dm Sans', sans-serif;
+}
+
+.marquee-container{
+    overflow: hidden;
+    background-color: rgb(100, 5, 5);
+    color: #fff;
+    white-space: nowrap;
+    padding: 10px 0;
+    font-weight: bold;
+    font-size: 1rem;
+    position: relative;
+    z-index: 999;
+}
+
+.marquee{
+    display: inline-block;
+    white-space: nowrap;
+    animation: scroll-left 15s linear infinite;
+}
+
+.marquee span{
+    display: inline-block;
+    padding-right: 100px;
+}
+
+@keyframes scroll-left{
+    0%{
+        transform: translate(0%);
+    }
+    100%{
+        transform: translate(-50%);
+    }
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 10px 6%;
+    background-color: white;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 100px;
+}
+
+.logo{
+    font-size: 3rem;
+    color: rgb(125, 24, 24);
+}
+
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.navbar li{
+    list-style-type: none;
+    position: relative;
+}
+
+.navbar li a{
+    text-decoration: none;
+    color: black;
+    font-size: 1.5rem;
+}
+
+.navbar li a:hover{
+    border-bottom: 2px solid black;
+}
+
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    top: 100%;
+    left: 0;
+    list-style-type: none;
+    border: 1px solid #ddd;
+    padding: 0;
+    margin: 0;
+    max-width: 300px;
+}
+
+.dropdown-menu li{
+    padding: 20px;
+}
+
+.dropdown-menu li a{
+    color: #000;
+    display: block;
+    text-decoration: none;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+/* about section */
+
+.about-hero{
+    margin: 100px auto;
+    width: 50%;
+}
+
+.about-hero span{
+    color: #e91e63;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.about-hero h1{
+    font-size: 2.7rem;
+    margin-bottom: 20px;
+    color: #e91e63;
+}
+
+.about-hero p{
+    font-size: 1.6rem;
+    line-height: 35px;
+}
+
+.brand-img{
+    width: 70%;
+    height: 70%;
+    border: 3px solid black;   
+}
+
+.brand-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    border: 3px solid black;
+    border-top-right-radius: 50%;
+    border-bottom-right-radius: 50%;
+    margin: 50px auto;
+}
+
+.brand-story h2{
+    font-size: 2.7rem;
+    margin: 20px;
+    color: #e91e63;
+}
+
+.brand-story p{
+    font-size: 1.6rem;
+    margin: 30px;
+}
+
+/* what we offer */
+
+.what-we-offer{
+    text-align: left;
+    border: 1px solid black;
+    margin: 100px 600px;
+}
+
+.what-we-offer h2{
+    font-size: 2.7rem;
+    margin-bottom: 30px;
+    color: #e91e63;
+}
+
+.what-we-offer ul{
+   list-style: circle;
+   line-height: 40px;
+}
+
+.what-we-offer ul li{
+    font-size: 1.7rem;
+}
+
+/* mission and vision */
+.mission-vision{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.box{
+    background-color: #e91e63;
+    width: 30%;
+    height: 30%;
+    padding: 60px;
+    border-radius: 25%;
+
+}
+
+.box h3{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.box p{
+    font-size: 1.6rem;
+    color: antiquewhite;
+}
+
+/* why us */
+.why-us{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    box-shadow: 0 2px 18px rgba(0, 0, 0, 0.3);
+    width: 70%;
+    height: 60%;
+    margin: 200px auto;
+    padding: 20px;
+}
+
+.why-us-img img{
+    width: 100%;
+    height: 100%;
+}
+
+.why-us-point h2{
+    font-size: 2.5rem;
+    color: #e91e63;
+    margin-bottom: 30px;
+}
+
+.why-us-point ul li{
+    font-size: 1.5rem;
+    line-height: 40px;
+}
+
+
+/* footer section */
+footer{
+    background-color: black;
+    color: white;
+    height: 80vh;
+}
+
+.footer-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin: 50px;
+    padding: 100px 50px;
+}
+
+.footer-container > div{
+    width: 400px;
+}
+
+footer ul{
+    list-style-type: none;
+}
+
+footer a:hover{
+    font-size: 1.6rem;
+    color: #e91e63;
+   
+}
+
+footer a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.3rem;
+}
+
+footer h4{
+    margin-bottom: 10px;
+    font-size: 2rem;
+    color: #e91e63;
+}
+
+footer p{
+    font-size: 1.3rem;
+}
+
+.footer-contact span{
+    border-bottom: 1px solid #e91e63;
+    margin-right: 4px;
+}
+
+.footer-socials{
+    color: #e91e63;
+    font-size: 24px;
+    margin: 1 10px;
+    transition: color 0.3s ease;
+}
+
+.footer-newsletter input{
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    color: #444;
+}
+
+.footer-newsletter button{
+    padding: 10px;
+    color: #e91e63;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.footer-newsletter button:hover{
+    border: 2px solid #e91e63;
+
+}
+
+.footer-bottom{
+    text-align: center;
+}
